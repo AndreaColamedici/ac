@@ -3,629 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Andrea Colamedici — Filósofo, Editor, Escritor</title>
-    <meta name="description" content="Andrea Colamedici es filósofo, editor y escritor. Cofundador de Tlon, trabaja en filosofía de la inteligencia artificial, teoría de los medios y pensamiento contemporáneo.">
+    <title>Andrea Colamedici — Filósofo, editor, escritor</title>
+    <meta name="description" content="Andrea Colamedici es filósofo, editor y escritor. Cofundador de Tlon, trabaja sobre filosofía de la inteligencia artificial, teoría de los medios y pensamiento contemporáneo.">
     <link rel="canonical" href="https://andreacolamedici.com/es/index.html">
     <link rel="alternate" hreflang="en" href="https://andreacolamedici.com/">
     <link rel="alternate" hreflang="es" href="https://andreacolamedici.com/es/index.html">
     <link rel="alternate" hreflang="x-default" href="https://andreacolamedici.com/">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230a0a0a%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%232a6b6b%27/%3E%3C/svg%3E">
-<meta property="og:title" content="Andrea Colamedici — Filósofo, editor, escritor">
-<meta property="og:description" content="Estudio cómo se construye la realidad. Cofundador de Tlon; como Jianwei Xun, autor de Hipnocracia y Pensamiento Prompt.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://andreacolamedici.com/es/">
-<meta property="og:image" content="https://andreacolamedici.com/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Andrea Colamedici — philosopher, publisher, writer.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Andrea Colamedici — Filósofo, editor, escritor">
-<meta name="twitter:description" content="Estudio cómo se construye la realidad. Cofundador de Tlon; como Jianwei Xun, autor de Hipnocracia y Pensamiento Prompt.">
-<meta name="twitter:image" content="https://andreacolamedici.com/og-image.jpg">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:title" content="Andrea Colamedici — Filósofo, editor, escritor">
+    <meta property="og:description" content="Estudio cómo se construye la realidad. Cofundador de Tlon; como Jianwei Xun, autor de Hipnocracia y Pensar con prompts.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://andreacolamedici.com/es/index.html">
+    <meta property="og:image" content="https://andreacolamedici.com/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Andrea Colamedici — Filósofo, editor, escritor">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Andrea Colamedici — Filósofo, editor, escritor">
+    <meta name="twitter:description" content="Estudio cómo se construye la realidad. Cofundador de Tlon; como Jianwei Xun, autor de Hipnocracia y Pensar con prompts.">
+    <meta name="twitter:image" content="https://andreacolamedici.com/og-image.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap">
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../assets/css/style.css">
-    <style>
-        /* Neural Network Canvas */
-        #neural-canvas {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            z-index: 0;
-            opacity: 0.4;
-        }
-        
-        .hero {
-            position: relative;
-            z-index: 1;
-        }
-
-        /* Language Switcher */
-        .lang-switch {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            margin-left: 1.5rem;
-            padding-left: 1.5rem;
-            border-left: 1px solid var(--grigio-chiaro);
-        }
-        .lang-switch a {
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-            color: var(--grigio);
-            text-decoration: none;
-            padding: 0.25rem 0.5rem;
-            border-radius: 3px;
-            transition: all 0.3s ease;
-        }
-        .lang-switch a:hover {
-            color: var(--nero);
-        }
-        .lang-switch a.active {
-            color: var(--ottanio);
-            background: rgba(42, 107, 107, 0.1);
-        }
-        @media (max-width: 900px) {
-            .lang-switch {
-                position: absolute;
-                right: 4rem;
-                top: 50%;
-                transform: translateY(-50%);
-                margin: 0;
-                padding: 0;
-                border: none;
-            }
-        }
-
-        /* Glitch Effect */
-        .glitch {
-            position: relative;
-        }
-        .glitch::before,
-        .glitch::after {
-            content: attr(data-text);
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            opacity: 0;
-        }
-        .glitch::before {
-            color: #ff006e;
-            z-index: -1;
-        }
-        .glitch::after {
-            color: #00f5d4;
-            z-index: -2;
-        }
-        .glitch.active::before {
-            animation: glitch-1 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
-            opacity: 0.8;
-        }
-        .glitch.active::after {
-            animation: glitch-2 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
-            opacity: 0.8;
-        }
-        @keyframes glitch-1 {
-            0%, 100% { transform: translate(0); }
-            20% { transform: translate(-3px, 3px); }
-            40% { transform: translate(-3px, -3px); }
-            60% { transform: translate(3px, 3px); }
-            80% { transform: translate(3px, -3px); }
-        }
-        @keyframes glitch-2 {
-            0%, 100% { transform: translate(0); }
-            20% { transform: translate(3px, -3px); }
-            40% { transform: translate(3px, 3px); }
-            60% { transform: translate(-3px, -3px); }
-            80% { transform: translate(-3px, 3px); }
-        }
-
-        /* Magnetic cursor effect */
-        .magnetic {
-            transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
-        }
-
-        /* Scramble text cursor */
-        .scramble-cursor {
-            display: inline-block;
-            width: 2px;
-            height: 1em;
-            background: var(--ottanio);
-            margin-left: 2px;
-            animation: blink 0.8s infinite;
-            vertical-align: text-bottom;
-        }
-        @keyframes blink {
-            0%, 50% { opacity: 1; }
-            51%, 100% { opacity: 0; }
-        }
-
-        /* Enhanced hero photo */
-        .hero-photo-frame {
-            position: relative;
-            overflow: hidden;
-        }
-        .hero-photo-frame::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: conic-gradient(from 0deg, transparent, var(--ottanio), transparent 30%);
-            animation: rotate-border 8s linear infinite;
-            opacity: 0;
-            transition: opacity 0.5s ease;
-        }
-        .hero-photo-frame:hover::before {
-            opacity: 0.3;
-        }
-        @keyframes rotate-border {
-            100% { transform: rotate(360deg); }
-        }
-        .hero-photo-frame img {
-            position: relative;
-            z-index: 1;
-        }
-
-        /* Floating elements */
-        .float-element {
-            position: absolute;
-            font-family: 'Instrument Serif', serif;
-            font-size: 8rem;
-            opacity: 0.03;
-            pointer-events: none;
-            color: var(--ottanio);
-            z-index: 0;
-        }
-        .float-1 { top: 10%; right: 5%; animation: float 20s ease-in-out infinite; }
-        .float-2 { bottom: 20%; left: 3%; animation: float 25s ease-in-out infinite reverse; }
-        .float-3 { top: 40%; right: 15%; animation: float 18s ease-in-out infinite 2s; font-size: 5rem; }
-        @keyframes float {
-            0%, 100% { transform: translateY(0) rotate(0deg); }
-            25% { transform: translateY(-20px) rotate(5deg); }
-            50% { transform: translateY(0) rotate(0deg); }
-            75% { transform: translateY(20px) rotate(-5deg); }
-        }
-
-        /* Hypnocracy trance effect */
-        .trance-container {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
-            pointer-events: none;
-        }
-        .trance-char {
-            position: absolute;
-            font-family: 'Instrument Serif', serif;
-            color: rgba(255,255,255,0.03);
-            animation: trance-float 15s ease-in-out infinite;
-        }
-        @keyframes trance-float {
-            0%, 100% { transform: translateY(0) scale(1); opacity: 0.02; }
-            50% { transform: translateY(-30px) scale(1.1); opacity: 0.05; }
-        }
-
-        /* Pulsing glow for featured section */
-        .featured-glow {
-            animation: pulse-glow 4s ease-in-out infinite;
-        }
-        @keyframes pulse-glow {
-            0%, 100% { opacity: 0.3; transform: scale(1); }
-            50% { opacity: 0.5; transform: scale(1.1); }
-        }
-
-        /* Enhanced section transitions */
-        .reveal {
-            opacity: 0;
-            transform: translateY(60px);
-            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-        .reveal.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Upcoming items stagger */
-        .upcoming-item {
-            opacity: 0;
-            transform: translateX(-30px);
-            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-        .reveal.visible .upcoming-item {
-            opacity: 1;
-            transform: translateX(0);
-        }
-        .reveal.visible .upcoming-item:nth-child(1) { transition-delay: 0.1s; }
-        .reveal.visible .upcoming-item:nth-child(2) { transition-delay: 0.2s; }
-        .reveal.visible .upcoming-item:nth-child(3) { transition-delay: 0.3s; }
-        .reveal.visible .upcoming-item:nth-child(4) { transition-delay: 0.4s; }
-        .reveal.visible .upcoming-item:nth-child(5) { transition-delay: 0.5s; }
-        .reveal.visible .upcoming-item:nth-child(6) { transition-delay: 0.6s; }
-        .reveal.visible .upcoming-item:nth-child(7) { transition-delay: 0.7s; }
-        .reveal.visible .upcoming-item:nth-child(8) { transition-delay: 0.8s; }
-        .reveal.visible .upcoming-item:nth-child(9) { transition-delay: 0.9s; }
-
-        /* Noise overlay */
-        .noise-overlay {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            z-index: 9999;
-            opacity: 0.015;
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
-        }
-
-        /* Hero intro animation */
-        .hero-intro > * {
-            opacity: 0;
-            transform: translateY(30px);
-            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-        }
-        .hero-label { animation-delay: 0.2s; }
-        .hero-name { animation-delay: 0.4s; }
-        .hero-tagline { animation-delay: 0.6s; }
-        .hero-meta { animation-delay: 0.8s; }
-        @keyframes fadeInUp {
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* Scan line effect on featured */
-        .scan-line {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 2px;
-            background: linear-gradient(90deg, transparent, var(--ottanio), transparent);
-            opacity: 0.3;
-            animation: scan 8s linear infinite;
-        }
-        @keyframes scan {
-            0% { top: 0; }
-            100% { top: 100%; }
-        }
-
-        /* Interactive trace */
-        .trace {
-            position: relative;
-            overflow: hidden;
-        }
-        .trace::before {
-            content: '';
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            width: 0;
-            height: 0;
-            background: radial-gradient(circle, var(--ottanio) 0%, transparent 70%);
-            opacity: 0;
-            transform: translate(-50%, -50%);
-            transition: all 0.8s ease;
-        }
-        .trace:hover::before {
-            width: 300px;
-            height: 300px;
-            opacity: 0.1;
-        }
-
-        /* RECENT / HIGHLIGHTS SECTION */
-        .recent-section {
-            background: #fafafa;
-            padding: 5rem 0;
-        }
-        .recent-event {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-        .recent-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 3rem;
-            padding-bottom: 1rem;
-            border-bottom: 1px solid var(--grigio-chiaro);
-        }
-        .recent-title {
-            font-family: 'Instrument Serif', serif;
-            font-size: 1.5rem;
-            font-weight: 400;
-        }
-        .recent-year {
-            font-size: 0.75rem;
-            font-weight: 600;
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-            color: var(--ottanio);
-        }
-        
-        .recent-card {
-            display: grid;
-            grid-template-columns: 1fr 2fr;
-            gap: 3rem;
-            align-items: start;
-        }
-        .recent-card + .recent-card {
-            margin-top: 3rem;
-            padding-top: 3rem;
-            border-top: 1px solid var(--grigio-chiaro);
-        }
-        .recent-card-meta {
-            position: sticky;
-            top: 6rem;
-        }
-        .recent-card-location {
-            font-size: 0.7rem;
-            font-weight: 600;
-            letter-spacing: 0.2em;
-            text-transform: uppercase;
-            color: var(--ottanio);
-            margin-bottom: 0.5rem;
-        }
-        .recent-card-name {
-            font-family: 'Instrument Serif', serif;
-            font-size: 2rem;
-            font-weight: 400;
-            line-height: 1.2;
-            margin-bottom: 0.75rem;
-        }
-        .recent-card-name em {
-            font-style: italic;
-        }
-        .recent-card-date {
-            font-size: 0.85rem;
-            color: var(--grigio);
-        }
-        
-        .recent-card-facts {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-        .recent-fact {
-            display: grid;
-            grid-template-columns: auto 1fr auto;
-            gap: 1.5rem;
-            align-items: start;
-            padding: 1.5rem;
-            background: var(--bianco);
-            border: 1px solid var(--grigio-chiaro);
-            transition: all 0.4s ease;
-        }
-        .recent-fact:hover {
-            border-color: var(--ottanio);
-            transform: translateX(5px);
-        }
-        .recent-fact-num {
-            font-family: 'Instrument Serif', serif;
-            font-size: 2rem;
-            font-style: italic;
-            color: var(--ottanio);
-            line-height: 1;
-            opacity: 0.5;
-        }
-        .recent-fact-content h4 {
-            font-family: 'Instrument Serif', serif;
-            font-size: 1.15rem;
-            font-weight: 400;
-            margin-bottom: 0.5rem;
-        }
-        .recent-fact-content p {
-            font-size: 0.9rem;
-            color: var(--grigio);
-            line-height: 1.6;
-        }
-        .recent-fact-link {
-            align-self: center;
-        }
-        .recent-fact-link a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 36px;
-            height: 36px;
-            border: 1px solid var(--grigio-chiaro);
-            border-radius: 50%;
-            color: var(--grigio);
-            transition: all 0.3s ease;
-        }
-        .recent-fact-link a:hover {
-            background: var(--ottanio);
-            border-color: var(--ottanio);
-            color: var(--bianco);
-        }
-        
-        @media (max-width: 900px) {
-            .recent-card {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-            .recent-card-meta {
-                position: static;
-            }
-            .recent-fact {
-                grid-template-columns: auto 1fr;
-            }
-            .recent-fact-link {
-                grid-column: 1 / -1;
-                justify-self: end;
-            }
-        }
-
-        /* FIELD NOTE SECTION */
-        .field-note {
-            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
-            padding: 4rem 2rem;
-            position: relative;
-            overflow: hidden;
-        }
-        .field-note::before {
-            content: '👟';
-            position: absolute;
-            top: 50%;
-            right: 5%;
-            transform: translateY(-50%) rotate(-15deg);
-            font-size: 15rem;
-            opacity: 0.03;
-            pointer-events: none;
-        }
-        .field-note-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: auto 1fr auto;
-            gap: 3rem;
-            align-items: center;
-            position: relative;
-            z-index: 1;
-        }
-        .field-note-badge {
-            writing-mode: vertical-rl;
-            text-orientation: mixed;
-            transform: rotate(180deg);
-            font-size: 0.65rem;
-            font-weight: 600;
-            letter-spacing: 0.25em;
-            text-transform: uppercase;
-            color: var(--ottanio);
-            padding: 1rem 0;
-            border-left: 2px solid var(--ottanio);
-            padding-left: 0.75rem;
-        }
-        .field-note-main {
-            color: var(--bianco);
-        }
-        .field-note-date {
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-            color: rgba(255,255,255,0.4);
-            margin-bottom: 1rem;
-        }
-        .field-note-title {
-            font-family: 'Instrument Serif', serif;
-            font-size: clamp(1.75rem, 4vw, 2.5rem);
-            font-weight: 400;
-            line-height: 1.2;
-            margin-bottom: 1rem;
-            color: rgba(255,255,255,0.95);
-        }
-        .field-note-title em {
-            font-style: italic;
-            color: var(--ottanio);
-        }
-        .field-note-excerpt {
-            font-size: 1.05rem;
-            line-height: 1.7;
-            color: rgba(255,255,255,0.6);
-            max-width: 600px;
-        }
-        .field-note-cta {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 0.5rem;
-        }
-        .field-note-cta a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 60px;
-            height: 60px;
-            border: 1px solid rgba(255,255,255,0.2);
-            border-radius: 50%;
-            color: var(--bianco);
-            transition: all 0.4s ease;
-        }
-        .field-note-cta a:hover {
-            background: var(--ottanio);
-            border-color: var(--ottanio);
-            transform: scale(1.1);
-        }
-        .field-note-cta span {
-            font-size: 0.65rem;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: rgba(255,255,255,0.4);
-        }
-        
-        @media (max-width: 900px) {
-            .field-note-content {
-                grid-template-columns: 1fr;
-                gap: 1.5rem;
-                text-align: center;
-            }
-            .field-note-badge {
-                writing-mode: horizontal-tb;
-                transform: none;
-                border-left: none;
-                border-bottom: 2px solid var(--ottanio);
-                padding: 0 0 0.5rem 0;
-                justify-self: center;
-            }
-            .field-note-excerpt {
-                margin: 0 auto;
-            }
-            .field-note-cta {
-                flex-direction: row;
-                justify-content: center;
-            }
-            .field-note::before {
-                font-size: 8rem;
-                right: -5%;
-                opacity: 0.02;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="../assets/css/home.css">
+    <link rel="preload" as="image" href="../assets/images/foto1-1200.jpg" imagesrcset="../assets/images/foto1-600.jpg 600w, ../assets/images/foto1-1200.jpg 1200w, ../assets/images/foto1.jpg 2400w" imagesizes="(max-width: 860px) 100vw, 58vw">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-
-    <div class="noise-overlay"></div>
-    <canvas id="neural-canvas"></canvas>
-
+    <a class="skip" href="#main">Ir al contenido</a>
     <header>
-        <a href="./" class="logo magnetic">
-            <span class="pulse-signal"></span>
-            Andrea <em>Colamedici</em>
-        </a>
-        <nav>
-            <a href="libros.html" class="magnetic">Libros</a>
-            <a href="investigacion.html" class="magnetic">Investigación</a>
-            <a href="conferencias.html" class="magnetic">Conferencias</a>
-            <a href="prensa.html" class="magnetic">Prensa</a>
-            <a href="contacto.html" class="magnetic">Contacto</a>
+        <a href="index.html" class="logo"><span class="pulse-signal"></span>Andrea <em>Colamedici</em></a>
+        <nav aria-label="Main">
+            <a href="libros.html">Libros</a>
+            <a href="investigacion.html">Investigación</a>
+            <a href="conferencias.html">Conferencias</a>
+            <a href="prensa.html">Prensa</a>
+            <a href="contacto.html">Contacto</a>
             <div class="lang-switch">
-                <a href="../index.html">EN</a>
-                <a href="index.html" class="active">ES</a>
+                <a href="../index.html" lang="en">EN</a>
+                <a href="index.html" class="active" aria-current="true" lang="es">ES</a>
             </div>
         </nav>
-        <div class="lang-switch" style="position: absolute; right: 4rem; top: 50%; transform: translateY(-50%); display: none;">
-            <a href="../index.html">EN</a>
-            <a href="index.html" class="active">ES</a>
-        </div>
-        <div class="hamburger" id="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu" style="background:none;border:0;padding:0">
+            <span></span><span></span><span></span>
+        </button>
     </header>
 
     <div class="mobile-menu" id="mobileMenu">
@@ -634,882 +57,233 @@
         <a href="conferencias.html">Conferencias</a>
         <a href="prensa.html">Prensa</a>
         <a href="contacto.html">Contacto</a>
-        <div style="margin-top: 2rem; display: flex; gap: 1rem; justify-content: center;">
-            <a href="../index.html" style="opacity: 0.5;">EN</a>
-            <a href="index.html" style="color: var(--ottanio);">ES</a>
+        <div class="mobile-lang-switch">
+            <a href="../index.html" lang="en">EN</a>
+                <a href="index.html" class="active" aria-current="true" lang="es">ES</a>
         </div>
     </div>
 
-    <main>
-        <!-- Floating background elements -->
-        <div class="float-element float-1">?</div>
-        <div class="float-element float-2">∞</div>
-        <div class="float-element float-3">谎</div>
-
-        <section class="hero">
-            <div class="hero-photo">
-                <div class="hero-photo-frame">
-                    <img src="../assets/images/foto1-1200.jpg" srcset="../assets/images/foto1-600.jpg 600w, ../assets/images/foto1-1200.jpg 1200w, ../assets/images/foto1.jpg 2400w" sizes="(max-width: 900px) 350px, 40vw" width="2400" height="1792" fetchpriority="high" decoding="async" alt="Andrea Colamedici">
+    <main id="main">
+        <section class="hero-x wrap" aria-labelledby="name">
+            <h1 id="name" class="rise">Andrea Colamedici</h1>
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <p class="lead rise" style="--i:1">Filósofo, editor y escritor. Estudio cómo se construye la realidad; la línea entre estudiarla y construirla es más fina de lo que crees.</p>
+                    <p class="hero-sub rise" style="--i:2">Cofundador de <a href="https://tlon.it" target="_blank" rel="noopener">Tlon</a> con Maura Gancitano. Como Jianwei Xun, autor de <a href="hipnocracia.html"><em>Hipnocracia</em></a> y <a href="pensar-con-prompts.html"><em>Pensar con prompts</em></a>.</p>
+                    <div class="hero-actions rise" style="--i:3">
+                        <a class="btn" href="contacto.html">Invitarme a hablar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                        <a class="more" href="#upcoming">Dónde estaré</a>
+                    </div>
+                    <div class="next rise" style="--i:4" id="next" aria-live="polite">
+                        <p class="next-when" id="next-when">18 de diciembre</p>
+                        <p class="next-what" id="next-what">Io&amp;AI. Dialoghi fra intelligenze, Trento</p>
+                    </div>
                 </div>
-            </div>
-            <div class="hero-intro">
-                <span class="hero-label">Filósofo · Editor · Escritor</span>
-                <h1 class="hero-name glitch" data-text="Andrea Colamedici">Andrea <em>Colamedici</em></h1>
-                <p class="hero-tagline" id="scramble-text">Estudio cómo se construye la realidad. La línea entre estudiarla y construirla es más fina de lo que crees.</p>
-                <p class="hero-tagline-sub" style="margin-top: 0.5rem; opacity: 0; animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; animation-delay: 0.7s;">Cofundador de <a href="https://tlon.it" target="_blank">Tlon</a>; como Jianwei Xun, autor de <a href="hipnocracia.html">Hipnocracia</a> y <a href="pensar-con-prompts.html">Pensar con prompts</a>.</p>
-                <div class="hero-meta">
-                    <span>Roma, 1987</span>
-                    <span>Presidente de GenIA, Hub de IA en AANT</span>
-                    <span>Director filosófico, Festival del Pensare Contemporaneo</span>
-                </div>
-            </div>
-        </section>
-
-        <section class="section reveal">
-            <div class="section-content">
-                <div class="section-header">
-                    <h2 class="section-title">Próximos eventos</h2>
-                    <span class="section-num">2026–27</span>
-                </div>
-                <div class="upcoming-grid">
-                    <div class="upcoming-item" data-end="2026-11-14">
-                        <span class="upcoming-date">14 de noviembre</span>
-                        <div class="upcoming-info">
-                            <h3><a href="https://philosophietage.ch/fr/home" target="_blank">13<sup>es</sup> Journées philosophiques de Bienne</a></h3>
-                            <p><em>Le courage de perdre la réalité</em>, con Maura Gancitano.</p>
-                        </div>
-                        <span class="upcoming-location">Biel/Bienne</span>
-                    </div>
-                    <div class="upcoming-item" data-end="2026-11-25">
-                        <span class="upcoming-date">25 de noviembre</span>
-                        <div class="upcoming-info">
-                            <h3>INSIDE · Gallerie d'Italia</h3>
-                            <p>Conferencia sobre Europa con Maura Gancitano, con el Circolo dei Lettori.</p>
-                        </div>
-                        <span class="upcoming-location">Turín</span>
-                    </div>
-                    <div class="upcoming-item" data-end="2026-11-28">
-                        <span class="upcoming-date">27–28 de noviembre</span>
-                        <div class="upcoming-info">
-                            <h3>ICS Exchange Europe 2026</h3>
-                            <p>Presidencia del track Social Engagement and Communication, con Maura Gancitano.</p>
-                        </div>
-                        <span class="upcoming-location">Sibiu, Rumanía</span>
-                    </div>
-                    <div class="upcoming-item" data-end="2026-12-31">
-                        <span class="upcoming-date">Otoño</span>
-                        <div class="upcoming-info">
-                            <h3><a href="https://www.muse.it/muse-tech/" target="_blank">IO &amp; AI</a></h3>
-                            <p>Exposición sobre la coevolución de inteligencia humana y artificial. <a href="https://www.muse.it/" target="_blank">MUSE – Museo delle Scienze</a>, Trento. Miembro del Comité Científico.</p>
-                        </div>
-                        <span class="upcoming-location">Trento</span>
-                    </div>
-                    <div class="upcoming-item" data-end="2027-01-18">
-                        <span class="upcoming-date">11–18 de enero de 2027</span>
-                        <div class="upcoming-info">
-                            <h3><a href="https://congresofuturo.cl/" target="_blank">Congreso Futuro</a></h3>
-                            <p>Regreso al congreso chileno sobre ciencia y pensamiento, con Maura Gancitano.</p>
-                        </div>
-                        <span class="upcoming-location">Chile</span>
-                    </div>
-                    <div class="upcoming-item" data-end="2027-02-14">
-                        <span class="upcoming-date">11–14 de febrero de 2027</span>
-                        <div class="upcoming-info">
-                            <h3>Peripheral Constellation</h3>
-                            <p>Con Maura Gancitano.</p>
-                        </div>
-                    <div class="upcoming-item" data-end="2027-09-27">
-                        <span class="upcoming-date">23–27 de septiembre de 2027</span>
-                        <div class="upcoming-info">
-                            <h3><a href="https://www.pensarecontemporaneo.it/" target="_blank">Festival del Pensare Contemporaneo</a></h3>
-                            <p>Quinta edición bajo su dirección filosófica.</p>
-                        </div>
-                        <span class="upcoming-location">Piacenza</span>
-                    </div>
-                        <span class="upcoming-location">Belgrado</span>
-                    </div>
+                <div class="hero-media">
+                    <figure class="hero-photo">
+                        <img src="../assets/images/foto1-1200.jpg" srcset="../assets/images/foto1-600.jpg 600w, ../assets/images/foto1-1200.jpg 1200w, ../assets/images/foto1.jpg 2400w" sizes="(max-width: 860px) 100vw, 58vw" width="2400" height="1792" fetchpriority="high" decoding="async" alt="Retrato de Andrea Colamedici">
+                    </figure>
                 </div>
             </div>
         </section>
 
-        <!-- Recent / Highlights -->
-        <section class="recent-section reveal">
-            <div class="recent-event">
-                <div class="recent-header">
-                    <h2 class="recent-title">Reciente</h2>
-                    <span class="recent-year">Enero–octubre de 2026</span>
-                </div>
+        <section class="sec wrap" id="upcoming" aria-labelledby="up-h">
+            <div class="sec-head">
+                <h2 class="h2 rise" id="up-h">Próximos eventos</h2>
+                <p class="rise" style="--i:1">Conferencias, exposiciones y festivales ya confirmados. Para una invitación, escribe desde la <a href="contacto.html">página de contacto</a>.</p>
+            </div>
+            <ol class="agenda" id="agenda">
+                <li class="rise" style="--i:0" data-start="2026-12-18" data-end="2026-12-18">
+                    <span class="agenda-date">18 de diciembre</span>
+                    <div><h3><a href="https://www.muse.it/" target="_blank" rel="noopener">Io&amp;AI. Dialoghi fra intelligenze</a></h3><p>Inauguración de la exposición sobre inteligencia humana y artificial en el MUSE – Museo delle Scienze. Miembro del Comité Científico.</p></div>
+                    <span class="agenda-place">Trento</span>
+                </li>
+                <li class="rise" style="--i:1" data-start="2027-01-11" data-end="2027-01-18">
+                    <span class="agenda-date">11–18 de enero de 2027</span>
+                    <div><h3><a href="https://congresofuturo.cl/" target="_blank" rel="noopener">Congreso Futuro</a></h3><p>Regreso al congreso chileno sobre ciencia y pensamiento, con Maura Gancitano.</p></div>
+                    <span class="agenda-place">Chile</span>
+                </li>
+                <li class="rise" style="--i:2" data-start="2027-02-11" data-end="2027-02-12">
+                    <span class="agenda-date">11–12 de febrero de 2027</span>
+                    <div><h3>Peripheral Constellation #4</h3><p><em>Thinking from the Periphery: Cognitive Sovereignty after AI</em>, con Maura Gancitano. Simposio en la Faculty of Media and Communications y después en el Museum of the 1990s.</p></div>
+                    <span class="agenda-place">Belgrado</span>
+                </li>
+                <li class="rise" style="--i:3" data-start="2027-09-23" data-end="2027-09-27">
+                    <span class="agenda-date">23–27 de septiembre de 2027</span>
+                    <div><h3><a href="https://www.pensarecontemporaneo.it/" target="_blank" rel="noopener">Festival del Pensare Contemporaneo</a></h3><p>Quinta edición bajo su dirección filosófica, con Maura Gancitano.</p></div>
+                    <span class="agenda-place">Piacenza</span>
+                </li>
+            </ol>
+        </section>
 
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Viena</p>
-                        <h3 class="recent-card-name"><em>TEDAI Vienna</em></h3>
-                        <p class="recent-card-date">28–30 de octubre de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Ponente, tema <em>AI &amp; Cognitive Sovereignty</em>. La conferencia TED europea sobre inteligencia artificial, en el Hofburg.</p>
-                            </div>
-                            <div class="recent-fact-link"><a href="https://tedai-vienna.ted.com/program" target="_blank" class="magnetic" aria-label="Abrir: tedai-vienna.ted.com"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
-                        </div>
-                    </div>
+        <section class="field" aria-labelledby="hyp-h">
+            <div class="wrap field-grid">
+                <div>
+                    <h2 id="hyp-h" class="rise"><em>Hipnocracia</em></h2>
+                    <p class="field-sub rise" style="--i:1">Trump, Musk y la nueva arquitectura de la realidad</p>
+                    <p class="field-text rise" style="--i:2">En 2024 inventé un filósofo chino llamado Jianwei Xun. Le Monde, El País y Libération reseñaron su libro. Cuando se reveló el engaño, demostró la tesis: vivimos en un régimen que opera directamente sobre la conciencia. Coescrito con Claude y ChatGPT como interlocutores críticos.</p>
+                    <p class="field-press rise" style="--i:3">Reseñado y discutido en El País, Le Monde, Libération, Corriere della Sera y La Stampa.</p>
+                    <a class="btn btn--light rise" style="--i:4" href="hipnocracia.html">El experimento <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
                 </div>
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Roma</p>
-                        <h3 class="recent-card-name"><em>Moisai · Domus Aurea</em></h3>
-                        <p class="recent-card-date">10 de octubre de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p><em>Architetture della meraviglia</em>: conferencia con Maura Gancitano en la Sala Ottagona de la Domus Aurea, para el festival del Parco archeologico del Colosseo.</p>
-                            </div>
-                            <div class="recent-fact-link"><a href="https://colosseo.it/evento/moisai-2026/" target="_blank" class="magnetic" aria-label="Abrir: colosseo.it"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Ciudad de México · en línea</p>
-                        <h3 class="recent-card-name"><em>Universidad Nacional Autónoma de México</em></h3>
-                        <p class="recent-card-date">30 de septiembre de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p><em>Aprender a pensar en la época de la pregunta.</em> Conferencia para el seminario del Laboratorio de Inteligencia Artificial, Sociedad e Interdisciplina.</p>
-                            </div>
-                            <div class="recent-fact-link"><a href="https://www.unam.mx/" target="_blank" class="magnetic" aria-label="Abrir: unam.mx"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Piacenza</p>
-                        <h3 class="recent-card-name"><em>Festival del Pensare Contemporaneo · Attraversamenti</em></h3>
-                        <p class="recent-card-date">24–27 de septiembre de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Cuarta edición bajo su dirección filosófica. Sus encuentros: <em>A cavallo di mezzanotte</em> con Alessandro Fusacchia y Andrea Ciucci; <em>Il sé digitale</em> con Vittorio Gallese; <em>Attraversare tempi oscuri</em> con Asma Mhalla y Gary Lachman; concierto filosófico de clausura con Marco Castello y Roy Paci.</p>
-                            </div>
-                            <div class="recent-fact-link"><a href="https://www.pensarecontemporaneo.it/" target="_blank" class="magnetic" aria-label="Abrir: pensarecontemporaneo.it"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Alpbach, Austria</p>
-                        <h3 class="recent-card-name"><em>European Forum Alpbach · Media &amp; Activism Lab</em></h3>
-                        <p class="recent-card-date">28–30 de agosto de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Miembro del laboratorio: <em>Can media and activism collaborate to strengthen democracy?</em> Organizado por EFA, facilitado por D-Hub, con el apoyo de ERSTE Foundation. Con Nika Kovač.</p>
-                            </div>
-                            <div class="recent-fact-link">                                <a href="https://www.alpbach.org/" target="_blank" class="magnetic" aria-label="Abrir: alpbach.org">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Umbria</p>
-                        <h3 class="recent-card-name"><em>Ipnocrazia · Umbria Green Festival</em></h3>
-                        <p class="recent-card-date">Agosto de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Performance de <em>Ipnocrazia</em> con Maura Gancitano.</p>
-                            </div>
-                            <div class="recent-fact-link">                                <a href="https://www.umbriagreenfestival.it/" target="_blank" class="magnetic" aria-label="Abrir: umbriagreenfestival.it">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Salamanca</p>
-                        <h3 class="recent-card-name"><em><a href="https://www.upsa.es/" target="_blank">Universidad Pontificia de Salamanca</a></em></h3>
-                        <p class="recent-card-date">1 de julio de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p><em>Pensar con prompts. Una crítica de la razón generativa.</em> Summer School 2026 con Cecilia Celeste Danesi.</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Pekín</p>
-                        <h3 class="recent-card-name"><em>Presentación del libro · Chongqing Publishing House</em></h3>
-                        <p class="recent-card-date">26 de junio de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Presentación de las ediciones chinas en Beijing SKP, con Maura Gancitano. Diálogo con la Dra. Feng Lisi.</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Pekín</p>
-                        <h3 class="recent-card-name"><em>2026 Fangtang Forum · Tsinghua University</em></h3>
-                        <p class="recent-card-date">22–23 de junio de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Panel <em>AI for the Humanities</em>. Conferencia <em>The Defective Daimon. Myth and Writing with Artificial Intelligence</em>. Con Pieter François, Matteo Pasquinelli, Yasuo Deguchi, Richard Sutton. Miembro del jurado del concurso internacional de escritura con IA.</p>
-                            </div>
-                            <div class="recent-fact-link">
-                                <a href="https://www.tsinghua.edu.cn/en/" target="_blank" class="magnetic" aria-label="Abrir: tsinghua.edu.cn">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Turín</p>
-                        <h3 class="recent-card-name"><em><a href="https://www.polito.it/ateneo/comunicazione-e-ufficio-stampa/avvisi/news?idn=27275" target="_blank">∀ISION_E</a></em> · Politecnico di Torino</h3>
-                        <p class="recent-card-date">5 de junio de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Congreso interdisciplinario sobre inteligencias extendidas en Dibujo y Representación. Castello del Valentino, <a href="https://www.polito.it/" target="_blank">Politecnico di Torino</a>.</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Bucarest</p>
-                        <h3 class="recent-card-name"><em><a href="https://www.confindustria.ro/" target="_blank">Confindustria Romania</a></em></h3>
-                        <p class="recent-card-date">28 de mayo de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Foro económico anual. Intervención con Maura Gancitano.</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Barcelona</p>
-                        <h3 class="recent-card-name"><em>The Peripheral Constellation</em></h3>
-                        <p class="recent-card-date">20–23 de mayo de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Red intelectual europea para la circulación de ideas más allá del dominio angloamericano. Con Laurent de Sutter, Ingrid Guardiola, Srećko Horvat.</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Barcelona</p>
-                        <h3 class="recent-card-name"><em><a href="https://www.santamonica.cat/es/exposicions-i-activitats/exposicions/2026/lassalt-de-la-illusio" target="_blank">L&rsquo;assalt de la il·lusió</a></em> · Centre d&rsquo;Arts Santa Mònica</h3>
-                        <p class="recent-card-date">Abril de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Intervención en la exposición colectiva del <a href="https://www.santamonica.cat/es" target="_blank">Centre d&rsquo;Arts Santa Mònica</a>.</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Italia</p>
-                        <h3 class="recent-card-name"><em><a href="https://arcipelagodellerealta.it" target="_blank">Arcipelago delle realtà</a></em></h3>
-                        <p class="recent-card-date">11–24 de marzo de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Lanzamiento del libro (UTET). Diez injertos digitales en directo en <a href="https://arcipelagodellerealta.it" target="_blank">arcipelagodellerealta.it</a>.</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Milán</p>
-                        <h3 class="recent-card-name"><em><a href="https://teatrocarcano.com/eventi/ipnocrazia-tlon-gancitano-colamedici-2526.htm" target="_blank">Hipnocracia</a></em> · Teatro Carcano</h3>
-                        <p class="recent-card-date">23 de marzo de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Jianwei Xun entrevistado en vivo por Maura Gancitano y Andrea Colamedici. 700 personas en el público. La performance que demostró que el público italiano quiere la conversación, no la controversia.</p>
-                            </div>
-                            <div class="recent-fact-link">
-                                <a href="https://teatrocarcano.com/eventi/ipnocrazia-tlon-gancitano-colamedici-2526.htm" target="_blank" class="magnetic" aria-label="Abrir: teatrocarcano.com">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                        <path d="M5 12h14M12 5l7 7-7 7"/>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Madrid</p>
-                        <h3 class="recent-card-name"><em><a href="https://parix.es" target="_blank">PARIX IA 2026</a></em></h3>
-                        <p class="recent-card-date">18 de marzo de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Conferencia sobre inteligencia artificial y el futuro del pensamiento en <a href="https://www.mataderomadrid.org/en/institutions/casa-del-lector" target="_blank">Casa del Lector</a>, <a href="https://www.mataderomadrid.org/en" target="_blank">Matadero Madrid</a>.</p>
-                            </div>
-                            <div class="recent-fact-link">
-                                <a href="https://parix.es" target="_blank" class="magnetic" aria-label="Abrir: parix.es">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                        <path d="M5 12h14M12 5l7 7-7 7"/>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Oslo</p>
-                        <h3 class="recent-card-name"><em>IA y política internacional</em></h3>
-                        <p class="recent-card-date">18 de marzo de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Conferencia sobre inteligencia artificial en las relaciones internacionales en LO i Oslo, con Maura Gancitano.</p>
-                            </div>
-                            <div class="recent-fact-link">
-                                
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                        <path d="M5 12h14M12 5l7 7-7 7"/>
-                                    </svg>
-                                
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Florencia</p>
-                        <h3 class="recent-card-name"><em><a href="https://voicesfestival.eu/conference-event/power-perception-and-manipulation/" target="_blank">VOICES</a></em> · Poder, percepción y manipulación</h3>
-                        <p class="recent-card-date">12 de marzo de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Panel en el <a href="https://voicesfestival.eu/programme-florence-2026/" target="_blank">Festival Europeo de Periodismo y Libertad de Prensa</a>, Teatro del Maggio Musicale Fiorentino. Con Jianwei Xun en escena.</p>
-                            </div>
-                            <div class="recent-fact-link">
-                                <a href="https://voicesfestival.eu/conference-event/power-perception-and-manipulation/" target="_blank" class="magnetic" aria-label="Abrir: voicesfestival.eu">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                        <path d="M5 12h14M12 5l7 7-7 7"/>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="recent-card">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Mendoza, Argentina</p>
-                        <h3 class="recent-card-name"><em><a href="https://www.dialogosdefuturo.com/" target="_blank">Diálogos de Futuro</a></em></h3>
-                        <p class="recent-card-date">4–6 de marzo de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <span class="recent-fact-num">1</span>
-                            <div class="recent-fact-content">
-                                <h4>Disertación magistral · <a href="https://www.dialogosdefuturo.com/" target="_blank">Congreso Futuro ARG2026</a></h4>
-                                <p>Conferencia sobre IA, ética y manipulación de la información en la <a href="https://legislaturamendoza.gob.ar/" target="_blank">Legislatura de Mendoza</a>.</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                        <div class="recent-fact">
-                            <span class="recent-fact-num">2</span>
-                            <div class="recent-fact-content">
-                                <h4>Taller Día Dos · <a href="https://www.dialogosdefuturo.com/" target="_blank">Congreso Futuro</a></h4>
-                                <p>Taller sobre pensamiento con prompts y filosofía de la IA para investigadores y docentes.</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                        <div class="recent-fact">
-                            <span class="recent-fact-num">3</span>
-                            <div class="recent-fact-content">
-                                <h4>Conferencia · <a href="https://www.uncuyo.edu.ar/" target="_blank">Universidad Nacional de Cuyo</a></h4>
-                                <p>Conferencia sobre inteligencia artificial y filosofía en la UNCuyo.</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="recent-card">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Nueva York, EE.UU.</p>
-                        <h3 class="recent-card-name"><em>Nueva York</em></h3>
-                        <p class="recent-card-date">Febrero 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <span class="recent-fact-num">1</span>
-                            <div class="recent-fact-content">
-                                <h4>The Botany of Wonder · Salotto NYC</h4>
-                                <p>Con Maura Gancitano, una conferencia sobre cultivar el asombro al final del mundo. Qué significa la belleza en un mundo que se disuelve.</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                        <div class="recent-fact">
-                            <span class="recent-fact-num">2</span>
-                            <div class="recent-fact-content">
-                                <h4>Pensar con prompts · Lanzamiento internacional</h4>
-                                <p>Publicación de la edición en inglés (<a href="https://politybooks.com/" target="_blank">Polity Press</a>) y la edición en español (<a href="https://rosameron.com/" target="_blank">Rosamerón</a>).</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Budapest</p>
-                        <h3 class="recent-card-name"><em><a href="https://konkoly.hu/en" target="_blank">Konkoly Observatory</a></em> · Seminario</h3>
-                        <p class="recent-card-date">19 de febrero de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Tlon en el <a href="https://konkoly.hu/en" target="_blank">instituto húngaro de investigación astronómica</a>. La filosofía se encuentra con la astrofísica.</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="recent-card" style="margin-bottom: 3rem;">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Milán, Bocconi</p>
-                        <h3 class="recent-card-name"><a href="https://www.aifestival.it/" target="_blank">AI Festival</a> · <em>El sobresujeto</em></h3>
-                        <p class="recent-card-date">22 de enero de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <div class="recent-fact-content">
-                                <p>Conferencia plenaria sobre la agencia híbrida en la era de las inteligencias autónomas. El experimento Jianwei Xun y el doble juego de la conciencia.</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="recent-card">
-                    <div class="recent-card-meta">
-                        <p class="recent-card-location">Santiago, Chile</p>
-                        <h3 class="recent-card-name"><em><a href="https://congresofuturo.cl" target="_blank">Congreso Futuro</a></em></h3>
-                        <p class="recent-card-date">13–14 de enero de 2026</p>
-                    </div>
-                    <div class="recent-card-facts">
-                        <div class="recent-fact">
-                            <span class="recent-fact-num">1</span>
-                            <div class="recent-fact-content">
-                                <h4>Cumbre de la Filosofía</h4>
-                                <p>Panel sobre IA y el futuro de la conciencia humana con José María Lassalle, Dominique Lestel, Renata Salecl, Shigeru Taguchi, Maurizio Ferraris e Ingrid Guardiola.</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                        <div class="recent-fact">
-                            <span class="recent-fact-num">2</span>
-                            <div class="recent-fact-content">
-                                <h4>Hipnocracia · Primera conferencia en español</h4>
-                                <p>Lectio sobre el trance algorítmico, la soberanía perceptiva y la performance filosófica detrás del experimento Jianwei Xun.</p>
-                            </div>
-                            <div class="recent-fact-link"></div>
-                        </div>
-                        <div class="recent-fact">
-                            <span class="recent-fact-num">3</span>
-                            <div class="recent-fact-content">
-                                <h4>Estos zapatos no son míos</h4>
-                                <p>Robado veinte minutos antes del panel, convertí la interrupción en demostración: pensar sin red, la fragilidad como el pensamiento encontrando su camino.</p>
-                            </div>
-                            <div class="recent-fact-link">
-                                <a href="santiago.html" class="magnetic" aria-label="Leer más">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                                        <path d="M5 12h14M12 5l7 7-7 7"/>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
+                <div class="covers">
+                    <figure class="rise" style="--i:0"><img src="../assets/images/ipnocrazia-it.jpg" alt="Ipnocrazia, edición italiana" width="400" height="600" loading="lazy" decoding="async"><figcaption>Italiano · Tlon</figcaption></figure>
+                    <figure class="rise" style="--i:1"><img src="../assets/images/ipnocrazia-fr.jpg" alt="Hypnocratie, edición francesa" width="400" height="600" loading="lazy" decoding="async"><figcaption>Francés · Philosophie Magazine</figcaption></figure>
+                    <figure class="rise" style="--i:2"><img src="../assets/images/ipnocrazia-es.jpg" alt="Hipnocracia, edición española" width="400" height="600" loading="lazy" decoding="async"><figcaption>Español · Rosamerón</figcaption></figure>
+                    <figure class="rise" style="--i:3"><img src="../assets/images/ipnocrazia-en.jpg" alt="Hypnocracy, edición inglesa" width="400" height="600" loading="lazy" decoding="async"><figcaption>Inglés</figcaption></figure>
                 </div>
             </div>
         </section>
 
-        <!-- Field Note: Santiago Story -->
-        <section class="field-note reveal">
-            <div class="field-note-content">
-                <div class="field-note-badge">Nota de campo</div>
-                <div class="field-note-main">
-                    <p class="field-note-date">Santiago de Chile · 14 de enero de 2026</p>
-                    <h2 class="field-note-title">Estos zapatos <em>no son míos</em></h2>
-                    <p class="field-note-excerpt">Lo que aprendí al ser robado veinte minutos antes de un diálogo con seis filósofos en el Congreso Futuro. La fragilidad se convirtió en el pensamiento encontrando su camino.</p>
+        <section class="sec wrap" aria-labelledby="pt-h">
+            <div class="book">
+                <div class="book-covers rise">
+                    <figure><img src="../assets/images/prompt-es.jpeg" alt="Pensar con prompts, edición española" width="400" height="600" loading="lazy" decoding="async"><figcaption>Español · Rosamerón</figcaption></figure>
+                    <figure><img src="../assets/images/Prompt.jpg" alt="Prompt Thinking, edición inglesa" width="400" height="600" loading="lazy" decoding="async"><figcaption>Inglés · Polity Press</figcaption></figure>
                 </div>
-                <div class="field-note-cta">
-                    <a href="santiago.html" class="magnetic" aria-label="Leer más">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <path d="M5 12h14M12 5l7 7-7 7"/>
-                        </svg>
-                    </a>
-                    <span>Leer</span>
+                <div class="book-text">
+                    <h2 class="h2 rise" id="pt-h"><em>Pensar con prompts</em></h2>
+                    <p class="rise" style="--i:1">Si <em>Hipnocracia</em> es el diagnóstico, <em>Pensar con prompts</em> es el método de navegación. Publicado en febrero de 2026 por <a href="https://rosameron.com/" target="_blank" rel="noopener">Rosamerón</a> en español y <a href="https://politybooks.com/" target="_blank" rel="noopener">Polity Press</a> en inglés, propone una disciplina: el arte de formular preguntas que generan pensamiento, no solo respuestas.</p>
+                    <p class="rise" style="--i:2">Desde la mayéutica socrática hasta la ingeniería de prompts, el libro muestra cómo toda gran tradición de pensamiento ha sido una tecnología para generar pensamiento a través de la pregunta justa. Enseñado en IED Roma y 24Ore Business School. Practicado a diario.</p>
+                    <a class="btn rise" style="--i:3" href="pensar-con-prompts.html">Descubrir el libro <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
                 </div>
+            </div>
+            <div class="shelf">
+                <a class="shelf-item rise" href="libros.html"><img src="../assets/images/algoritmo.jpg" alt="" width="72" height="108" loading="lazy"><span><span class="shelf-title">L’algoritmo di Babele</span><span class="shelf-meta" style="display:block">Con Simone Arcagni · Solferino, 2024</span></span></a>
+                <a class="shelf-item shelf-item--text rise" href="../arcipelago.html" style="grid-template-columns:1fr"><span><span class="shelf-title">Arcipelago delle realtà</span><span class="shelf-meta" style="display:block">Edición de Andrea Colamedici · UTET, 2026</span></span></a>
+                <a class="shelf-item shelf-item--text rise" href="libros.html" style="grid-template-columns:1fr"><span><span class="shelf-title">Todos los libros</span><span class="shelf-meta" style="display:block">Ensayos, capítulos y el trabajo con Maura Gancitano</span></span></a>
             </div>
         </section>
 
-        <section class="featured" id="hypnocracy-section">
-            <div class="scan-line"></div>
-            <div class="trance-container" id="trance-container"></div>
-            <div class="featured-bg">
-                <span class="featured-bg-text" id="huangChar">谎</span>
+        <section class="sec wrap" aria-labelledby="notes-h">
+            <div class="sec-head">
+                <h2 class="h2 rise" id="notes-h">Notas de campo</h2>
+                <p class="rise" style="--i:1">Dos textos escritos cerca de los hechos que los produjeron.</p>
             </div>
-            <div class="featured-glow"></div>
-            <div class="featured-content">
-                <span class="featured-label">Diagnóstico</span>
-                <h2 class="featured-title"><em>Hipnocracia</em></h2>
-                <p class="featured-subtitle">Trump, Musk y la nueva arquitectura de la realidad</p>
-                <p class="featured-desc">En 2024 inventé un filósofo chino llamado Jianwei Xun. Le Monde, El País y Libération reseñaron su libro. Cuando se reveló el engaño, demostró la tesis: vivimos en un régimen que opera directamente sobre la conciencia. Coescrito con Claude y ChatGPT como interlocutores críticos.</p>
-                <a href="hipnocracia.html" class="featured-cta magnetic">
-                    <span>El experimento</span>
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                        <path d="M5 12h14M12 5l7 7-7 7"/>
-                    </svg>
-                </a>
-                <div class="featured-press">
-                    <p class="featured-press-label">Publicado en</p>
-                    <div class="featured-press-logos">
-                        <span>El País</span>
-                        <span>Le Monde</span>
-                        <span>Libération</span>
-                        <span>Corriere della Sera</span>
-                        <span>La Stampa</span>
-                    </div>
-                </div>
+            <div class="notes">
+                <a class="note rise" style="--i:0" href="../traccia-visibile.html"><h3>La traza visible del pensamiento</h3><p><span class="note-meta">Nueva York, 1 de marzo de 2026.</span> Un protocolo para evaluar el proceso: leer la conversación entre estudiante y máquina como documento de pensamiento, en cinco ejes que miden la calidad de la pregunta y no la respuesta.</p><span class="more">Leer</span></a>
+                <a class="note rise" style="--i:1" href="santiago.html"><h3>Estos zapatos no son míos</h3><p><span class="note-meta">Santiago de Chile, 14 de enero de 2026.</span> Robado veinte minutos antes de un diálogo con seis filósofos en el Congreso Futuro. Lo que aprendí cuando la fragilidad se convirtió en el pensamiento encontrando su camino.</p><span class="more">Leer</span></a>
             </div>
         </section>
 
-        <section class="section reveal">
-            <div class="section-content">
-                <div class="section-header">
-                    <h2 class="section-title">Pensar con prompts</h2>
-                    <span class="section-num">Método</span>
-                </div>
-                <div class="text-content">
-                    <p>Si <em>Hipnocracia</em> es el diagnóstico, <em>Pensar con prompts</em> es el método de navegación. Publicado en febrero de 2026 por <strong><a href="https://politybooks.com/" target="_blank">Polity Press</a></strong> (inglés) y <strong><a href="https://rosameron.com/" target="_blank">Rosamerón</a></strong> (español), el libro propone una nueva disciplina: el arte de formular preguntas que generan pensamiento, no solo respuestas.</p>
-                    <p>Desde la mayéutica socrática hasta la ingeniería de prompts contemporánea, el texto atraviesa la historia de la filosofía para mostrar cómo toda gran tradición de pensamiento ha sido, en su núcleo, una tecnología para generar pensamiento a través de la formulación correcta de preguntas. Enseñado en <a href="https://www.ied.it/roma" target="_blank">IED</a> Roma y 24Ore Business School. Practicado diariamente.</p>
-                </div>
-                <div style="margin-top: 2rem;">
-                    <a href="pensar-con-prompts.html" class="featured-cta magnetic" style="color: var(--nero); border-color: var(--grigio-chiaro);">
-                        <span>Descubrir el libro</span>
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <path d="M5 12h14M12 5l7 7-7 7"/>
-                        </svg>
-                    </a>
-                </div>
-                <p class="section-connector">El hilo que conecta este trabajo es una pregunta: ¿cómo pensamos en la era del trance algorítmico?</p>
+        <section class="sec wrap" aria-labelledby="rec-h">
+            <div class="sec-head">
+                <h2 class="h2 rise" id="rec-h">Recientes</h2>
+                <p class="rise" style="--i:1">Una selección de 2026. Todas las conferencias, con fechas y lugares, están en la página de conferencias.</p>
             </div>
+            <ol class="recent">
+                <li class="rise"><span class="recent-when">1 y 3 dic</span><div><h3>Beautiful Minds · MAXXI</h3><p><span class="place">Roma.</span> El festival del <em>Corriere della Sera</em> sobre innovación. Una charla sobre <em>Hipnocracia</em> y el experimento Jianwei Xun; la presentación de <em>Arcipelago delle realtà</em>.</p></div></li>
+                <li class="rise"><span class="recent-when">18 nov</span><div><h3>Colegio de San Ildefonso · Miércoles de Futuros</h3><p><span class="place">Ciudad de México · en línea.</span> Mesa de Tecnología: <em>Los retos de las tecnologías del futuro</em>, para el Laboratorio de Futuros.</p></div></li>
+                <li class="rise"><span class="recent-when">14 nov</span><div><h3><a href="https://philosophietage.ch/fr/home" target="_blank" rel="noopener">Journées philosophiques de Bienne</a></h3><p><span class="place">Biel/Bienne.</span> <em>Le courage de perdre la réalité</em>, en francés, con Maura Gancitano.</p></div></li>
+                <li class="rise"><span class="recent-when">28–30 oct</span><div><h3><a href="https://tedai-vienna.ted.com/program" target="_blank" rel="noopener">TEDAI Vienna</a></h3><p><span class="place">Viena.</span> Ponente sobre <em>AI &amp; Cognitive Sovereignty</em> en la conferencia TED europea sobre inteligencia artificial, en el Hofburg.</p></div></li>
+                <li class="rise"><span class="recent-when">10 oct</span><div><h3><a href="https://colosseo.it/evento/moisai-2026/" target="_blank" rel="noopener">Moisai · Domus Aurea</a></h3><p><span class="place">Roma.</span> <em>Architetture della meraviglia</em>, con Maura Gancitano, en la Sala Ottagona de Nerón.</p></div></li>
+                <li class="rise"><span class="recent-when">24–27 sep</span><div><h3><a href="https://www.pensarecontemporaneo.it/" target="_blank" rel="noopener">Festival del Pensare Contemporaneo</a></h3><p><span class="place">Piacenza.</span> Cuarta edición bajo su dirección: con Vittorio Gallese, Asma Mhalla, Gary Lachman; concierto de clausura con Marco Castello y Roy Paci.</p></div></li>
+                <li class="rise"><span class="recent-when">28–30 ago</span><div><h3><a href="https://www.alpbach.org/" target="_blank" rel="noopener">European Forum Alpbach</a></h3><p><span class="place">Alpbach.</span> Media &amp; Activism Lab: ¿pueden los medios y el activismo fortalecer la democracia? Con Nika Kovač.</p></div></li>
+                <li class="rise"><span class="recent-when">22–23 jun</span><div><h3>Fangtang Forum · Tsinghua University</h3><p><span class="place">Pekín.</span> Panel <em>AI for the Humanities</em> y la ponencia <em>The Defective Daimon</em>; jurado del concurso internacional de escritura con IA.</p></div></li>
+                <li class="rise"><span class="recent-when">23 mar</span><div><h3>Hipnocracia · Teatro Carcano</h3><p><span class="place">Milán.</span> Jianwei Xun entrevistado en directo sobre el escenario, ante 700 personas.</p></div></li>
+                <li class="rise"><span class="recent-when">18 mar</span><div><h3><a href="../parix.html">PARIX IA 2026</a></h3><p><span class="place">Madrid.</span> Sobre los peligros cognitivos de la IA, en la Casa del Lector, Matadero.</p></div></li>
+                <li class="rise"><span class="recent-when">4–6 mar</span><div><h3>Diálogos de Futuro</h3><p><span class="place">Mendoza.</span> Disertación magistral en la Legislatura de Mendoza y conferencia en la Universidad Nacional de Cuyo.</p></div></li>
+                <li class="rise"><span class="recent-when">13–14 ene</span><div><h3><a href="https://congresofuturo.cl/" target="_blank" rel="noopener">Congreso Futuro</a></h3><p><span class="place">Santiago de Chile.</span> Cumbre de la filosofía con José María Lassalle, Renata Salecl, Maurizio Ferraris e Ingrid Guardiola.</p></div></li>
+            </ol>
+            <div class="recent-all"><a class="btn" href="conferencias.html">Todas las conferencias <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
         </section>
 
-        <section class="section reveal" style="background: #fafafa;">
-            <div class="section-content">
-                <div class="section-header">
-                    <h2 class="section-title">Biografía</h2>
-                    <span class="section-num">I</span>
+        <section class="bio" aria-labelledby="bio-h">
+            <div class="wrap bio-grid">
+                <div>
+                    <h2 class="h2 rise" id="bio-h">Biografía</h2>
+                    <dl class="facts rise" style="--i:1">
+                        <div><dt>Nacido</dt><dd>Roma, 1987</dd></div>
+                        <div><dt>Fundó</dt><dd>Tlon, con Maura Gancitano, 2014</dd></div>
+                        <div><dt>Dirige</dt><dd>Festival del Pensare Contemporaneo, Piacenza</dd></div>
+                        <div><dt>Preside</dt><dd>GenIA, hub de IA en AANT, Roma</dd></div>
+                        <div><dt>Enseña</dt><dd>IED Roma · 24Ore Business School · Universidad del Sur</dd></div>
+                        <div><dt>Asesora</dt><dd>Io&amp;AI, MUSE Trento · ∀ISION_E, Politecnico di Torino</dd></div>
+                    </dl>
                 </div>
-                <div class="text-content">
-                    <p>Soy filósofo, editor y escritor. En 2014 fundé <strong>Tlon</strong> junto con Maura Gancitano: un proyecto cultural que se manifiesta a través de festivales y eventos, una editorial, dos librerías, y divulgación online y offline, mezclando alta y baja cultura, analizando las necesidades y significados de nuestro tiempo, y conectando el mundo académico con la cultura popular.</p>
-                    <p>Enseño <strong>Pensar con prompts</strong> en IED Roma y 24Ore Business School, y <em>Borges y la Inteligencia Artificial</em> en la Universidad del Sur en Buenos Aires. Soy <strong>presidente de GenIA</strong>, un hub interdisciplinario sobre inteligencia artificial en AANT – Academia de Artes y Nuevas Tecnologías en Roma. En 2024–2025 tuve una beca de investigación en la Universidad de Foggia sobre inteligencia artificial y sistemas de pensamiento.</p>
-                    <p>Junto con Maura Gancitano soy <strong>director filosófico</strong> del Festival del Pensare Contemporaneo en Piacenza y el Carnaval de Putignano. He dado charlas TEDx sobre la filosofía de la inteligencia artificial (TEDxRoma) y la relación entre arte e IA (TEDxBarletta).</p>
-                    <p>Mi enfoque de la inteligencia artificial es dialógico. Trabajo <em>con</em> estos sistemas y los trato como interlocutores, y el pensamiento toma forma dentro del intercambio. Así se escribió <em>Hipnocracia</em>. Así pienso.</p>
+                <div class="bio-text rise" style="--i:1">
+                    <p>Soy filósofo, editor y escritor. En 2014 fundé <a href="https://tlon.it" target="_blank" rel="noopener">Tlon</a> con Maura Gancitano: un proyecto cultural hecho de festivales y eventos, una editorial, dos librerías y divulgación online y offline, que mezcla alta y baja cultura y conecta el mundo académico con la cultura popular.</p>
+                    <p>Enseño Pensar con prompts en IED Roma y 24Ore Business School, y <em>Borges y la Inteligencia Artificial</em> en la Universidad del Sur de Buenos Aires. Soy presidente de GenIA, un hub interdisciplinario sobre inteligencia artificial en AANT, la Academia de Artes y Nuevas Tecnologías de Roma. En 2024–2025 tuve una beca de investigación en la Universidad de Foggia sobre inteligencia artificial y sistemas de pensamiento.</p>
+                    <p>Con Maura Gancitano soy director filosófico del <a href="https://www.pensarecontemporaneo.it/" target="_blank" rel="noopener">Festival del Pensare Contemporaneo</a> de Piacenza y del Carnaval de Putignano. He dado charlas TEDx sobre la filosofía de la inteligencia artificial (TEDxRoma) y sobre arte e IA (TEDxBarletta).</p>
+                    <p>Formo parte de los comités científicos de <em>Io&amp;AI. Dialoghi fra intelligenze</em>, la exposición sobre inteligencia artificial del <a href="https://www.muse.it/" target="_blank" rel="noopener">MUSE – Museo delle Scienze</a> de Trento, y de ∀ISION_E, el congreso sobre inteligencias extendidas del Politecnico di Torino. En 2025 fui asesor experto de la Agenda Digital de Emilia-Romaña 2025–2029.</p>
+                    <p>Mi enfoque de la inteligencia artificial es dialógico. Trabajo <em>con</em> estos sistemas y los trato como interlocutores, y el pensamiento toma forma dentro del intercambio. Así se escribió <a href="hipnocracia.html"><em>Hipnocracia</em></a>. Así pienso.</p>
                 </div>
             </div>
         </section>
-
-        <section class="trace reveal">
-            <div class="trace-content">
-                <div class="trace-line"></div>
-                <p class="trace-text">Hay un experimento en curso. Cuando llegue el momento, lo verás.</p>
-                <a href="https://andreacolamedici.github.io/alveare/" target="_blank" class="trace-link">→</a>
-            </div>
-        </section>
-
     </main>
 
-    <footer>
-        <div class="footer-content">
-            <div class="footer-left">© 2026 Andrea Colamedici</div>
-            <div class="footer-links">
-                <a href="https://tlon.it" target="_blank">Tlon</a>
-                <a href="contacto.html">Contacto</a>
+    <footer class="foot">
+        <div class="wrap">
+            <p class="foot-name" aria-hidden="true">Andrea Colamedici</p>
+            <div class="foot-row">
+                <nav aria-label="Footer">
+                    <a href="libros.html">Libros</a>
+                    <a href="investigacion.html">Investigación</a>
+                    <a href="conferencias.html">Conferencias</a>
+                    <a href="prensa.html">Prensa</a>
+                    <a href="contacto.html">Contacto</a>
+                    <a href="https://tlon.it" target="_blank" rel="noopener">Tlon</a>
+                </nav>
+                <p class="foot-exp">Hay un experimento en curso. Cuando llegue el momento, <a href="https://andreacolamedici.github.io/alveare/" target="_blank" rel="noopener">lo verás</a>.</p>
+                <p>© 2026 Andrea Colamedici</p>
             </div>
         </div>
     </footer>
 
     <script>
-        // NEURAL NETWORK CANVAS
-        const canvas = document.getElementById('neural-canvas');
-        const ctx = canvas.getContext('2d');
-        let particles = [];
-        let mouse = { x: null, y: null, radius: 150 };
-
-        function resizeCanvas() {
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
+    (function () {
+        var L = {"months": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"], "today": "Hoy", "tomorrow": "Mañana", "in_days": "Dentro de {n} días", "in_weeks": "Dentro de {n} semanas", "in_months": "Dentro de {n} meses", "now": "Ahora, hasta el {d}"};
+        var today = new Date(); today.setHours(0, 0, 0, 0);
+        var iso = function (d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+        var t = iso(today);
+        // Gli appuntamenti passati escono da soli dall'agenda.
+        var items = Array.prototype.slice.call(document.querySelectorAll('#agenda li[data-end]'));
+        items.forEach(function (li) { if (li.dataset.end < t) li.remove(); });
+        // Il prossimo appuntamento, contato da oggi.
+        var next = document.querySelector('#agenda li[data-start]');
+        var box = document.getElementById('next');
+        if (!next) { if (box) box.remove(); }
+        else {
+            var s = new Date(next.dataset.start + 'T00:00:00'), e = new Date(next.dataset.end + 'T00:00:00');
+            var n = Math.round((s - today) / 864e5), when;
+            if (n <= 0) when = L.now.replace('{d}', e.getDate() + ' ' + L.months[e.getMonth()]);
+            else if (n === 1) when = L.tomorrow;
+            else if (n < 15) when = L.in_days.replace('{n}', n);
+            else if (n < 63) when = L.in_weeks.replace('{n}', Math.round(n / 7));
+            else when = L.in_months.replace('{n}', Math.round(n / 30.4));
+            var title = next.querySelector('h3').textContent.trim();
+            var place = next.querySelector('.agenda-place').textContent.trim();
+            var date = next.querySelector('.agenda-date').textContent.trim();
+            document.getElementById('next-when').textContent = when;
+            var what = document.getElementById('next-what');
+            what.textContent = '';
+            var a = document.createElement('a'); a.href = '#upcoming'; a.textContent = title;
+            what.appendChild(document.createTextNode(date + ' · ')); what.appendChild(a); what.appendChild(document.createTextNode(', ' + place));
         }
-        resizeCanvas();
-        window.addEventListener('resize', resizeCanvas);
-
-        class Particle {
-            constructor() {
-                this.x = Math.random() * canvas.width;
-                this.y = Math.random() * canvas.height;
-                this.vx = (Math.random() - 0.5) * 0.5;
-                this.vy = (Math.random() - 0.5) * 0.5;
-                this.radius = Math.random() * 2 + 1;
-            }
-            update() {
-                if (mouse.x !== null) {
-                    const dx = mouse.x - this.x;
-                    const dy = mouse.y - this.y;
-                    const dist = Math.sqrt(dx * dx + dy * dy);
-                    if (dist < mouse.radius) {
-                        const force = (mouse.radius - dist) / mouse.radius;
-                        this.vx -= (dx / dist) * force * 0.02;
-                        this.vy -= (dy / dist) * force * 0.02;
-                    }
-                }
-                this.x += this.vx;
-                this.y += this.vy;
-                if (this.x < 0 || this.x > canvas.width) this.vx *= -1;
-                if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
-                this.vx *= 0.99;
-                this.vy *= 0.99;
-            }
-            draw() {
-                ctx.beginPath();
-                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-                ctx.fillStyle = 'rgba(42, 107, 107, 0.5)';
-                ctx.fill();
-            }
-        }
-
-        for (let i = 0; i < 80; i++) {
-            particles.push(new Particle());
-        }
-
-        function connectParticles() {
-            for (let i = 0; i < particles.length; i++) {
-                for (let j = i + 1; j < particles.length; j++) {
-                    const dx = particles[i].x - particles[j].x;
-                    const dy = particles[i].y - particles[j].y;
-                    const dist = Math.sqrt(dx * dx + dy * dy);
-                    if (dist < 150) {
-                        ctx.beginPath();
-                        ctx.strokeStyle = `rgba(42, 107, 107, ${0.2 * (1 - dist / 150)})`;
-                        ctx.lineWidth = 0.5;
-                        ctx.moveTo(particles[i].x, particles[i].y);
-                        ctx.lineTo(particles[j].x, particles[j].y);
-                        ctx.stroke();
-                    }
-                }
-            }
-        }
-
-        function animateCanvas() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-            particles.forEach(p => {
-                p.update();
-                p.draw();
-            });
-            connectParticles();
-            requestAnimationFrame(animateCanvas);
-        }
-        animateCanvas();
-
-        window.addEventListener('mousemove', (e) => {
-            mouse.x = e.clientX;
-            mouse.y = e.clientY;
-        });
-
-        // GLITCH EFFECT
-        const glitchElement = document.querySelector('.glitch');
-        function triggerGlitch() {
-            glitchElement.classList.add('active');
-            setTimeout(() => glitchElement.classList.remove('active'), 300);
-        }
-        setInterval(() => {
-            if (Math.random() > 0.7) triggerGlitch();
-        }, 3000);
-
-        // SCRAMBLE TEXT EFFECT
-        const scrambleEl = document.getElementById('scramble-text');
-        const originalText = scrambleEl.textContent;
-        const chars = '!<>-_\\/[]{}—=+*^?#アイウエオカキクケコサシスセソ';
-        
-        function scrambleText() {
-            let iteration = 0;
-            const interval = setInterval(() => {
-                scrambleEl.textContent = originalText
-                    .split('')
-                    .map((char, index) => {
-                        if (index < iteration) return originalText[index];
-                        return chars[Math.floor(Math.random() * chars.length)];
-                    })
-                    .join('');
-                if (iteration >= originalText.length) clearInterval(interval);
-                iteration += 1/2;
-            }, 30);
-        }
-        setTimeout(scrambleText, 1000);
-        setInterval(() => {
-            if (Math.random() > 0.8) scrambleText();
-        }, 10000);
-
-        // MAGNETIC CURSOR EFFECT
-        document.querySelectorAll('.magnetic').forEach(el => {
-            el.addEventListener('mousemove', (e) => {
-                const rect = el.getBoundingClientRect();
-                const x = e.clientX - rect.left - rect.width / 2;
-                const y = e.clientY - rect.top - rect.height / 2;
-                el.style.transform = `translate(${x * 0.2}px, ${y * 0.2}px)`;
-            });
-            el.addEventListener('mouseleave', () => {
-                el.style.transform = 'translate(0, 0)';
-            });
-        });
-
-        // TRANCE CHARACTERS (Hypnocracy section)
-        const tranceContainer = document.getElementById('trance-container');
-        const tranceChars = ['谎', '梦', '幻', '睡', '醒'];
-        for (let i = 0; i < 15; i++) {
-            const char = document.createElement('span');
-            char.className = 'trance-char';
-            char.textContent = tranceChars[Math.floor(Math.random() * tranceChars.length)];
-            char.style.left = Math.random() * 100 + '%';
-            char.style.top = Math.random() * 100 + '%';
-            char.style.fontSize = (Math.random() * 8 + 4) + 'rem';
-            char.style.animationDelay = Math.random() * 5 + 's';
-            char.style.animationDuration = (Math.random() * 10 + 10) + 's';
-            tranceContainer.appendChild(char);
-        }
-
-        // ENHANCED CHINESE CHARACTER INTERACTION
-        const huangChar = document.getElementById('huangChar');
-        const featuredSection = document.getElementById('hypnocracy-section');
-        
-        if (huangChar && featuredSection) {
-            let rotation = 0;
-            featuredSection.addEventListener('mousemove', (e) => {
-                const rect = featuredSection.getBoundingClientRect();
-                const x = (e.clientX - rect.left) / rect.width - 0.5;
-                const y = (e.clientY - rect.top) / rect.height - 0.5;
-                rotation += 0.5;
-                
-                huangChar.style.transform = `
-                    translate(${x * 50}px, ${y * 50}px) 
-                    scale(${1 + Math.abs(x * y) * 0.3})
-                    rotate(${rotation * 0.1}deg)
-                `;
-                huangChar.style.opacity = 0.03 + Math.abs(x * y) * 0.08;
-                huangChar.style.filter = `blur(${Math.abs(x * y) * 5}px)`;
-            });
-            
-            featuredSection.addEventListener('mouseleave', () => {
-                huangChar.style.transform = '';
-                huangChar.style.opacity = '';
-                huangChar.style.filter = '';
-            });
-        }
-
-        // REVEAL ON SCROLL
-        const reveals = document.querySelectorAll('.reveal');
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) entry.target.classList.add('visible');
-            });
-        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-        reveals.forEach(el => observer.observe(el));
-
-        // MOBILE MENU
-        const hamburger = document.getElementById('hamburger');
-        const mobileMenu = document.getElementById('mobileMenu');
-        const header = document.querySelector('header');
-        hamburger.addEventListener('click', () => {
-            hamburger.classList.toggle('active');
-            mobileMenu.classList.toggle('active');
-            header.classList.toggle('menu-open');
-            document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
-        });
-        mobileMenu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                hamburger.classList.remove('active');
-                mobileMenu.classList.remove('active');
-                header.classList.remove('menu-open');
-                document.body.style.overflow = '';
-            });
-        });
-
-        // PARALLAX ON SCROLL
-        const floatElements = document.querySelectorAll('.float-element');
-        window.addEventListener('scroll', () => {
-            const scrollY = window.scrollY;
-            floatElements.forEach((el, i) => {
-                const speed = 0.1 + (i * 0.05);
-                el.style.transform = `translateY(${scrollY * speed}px)`;
-            });
-        });
-    </script>
-
-    <script>
-        // Nasconde automaticamente gli eventi già passati nella sezione Upcoming (data-end).
-        (function () {
-            const today = new Date().toISOString().slice(0, 10);
-            document.querySelectorAll('.upcoming-item[data-end]').forEach(el => { if (el.dataset.end < today) el.remove(); });
-        })();
+        // Entrate: ogni parte sale quando la sua sezione arriva.
+        var rise = document.querySelectorAll('.rise');
+        if ('IntersectionObserver' in window) {
+            var io = new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+            rise.forEach(function (el) { io.observe(el); });
+        } else rise.forEach(function (el) { el.classList.add('in'); });
+        requestAnimationFrame(function () { document.body.classList.add('is-ready'); });
+        // Header: si tira via scorrendo in giù, torna scorrendo in su.
+        var header = document.querySelector('header'), last = 0;
+        window.addEventListener('scroll', function () {
+            var y = window.pageYOffset;
+            header.classList.toggle('scrolled', y > 40);
+            header.style.transform = (y > last && y > 240 && !document.getElementById('mobileMenu').classList.contains('active')) ? 'translateY(-100%)' : '';
+            last = y;
+        }, { passive: true });
+        // Menu del telefono.
+        var hb = document.getElementById('hamburger'), mm = document.getElementById('mobileMenu');
+        var toggle = function (open) {
+            hb.classList.toggle('active', open); mm.classList.toggle('active', open); header.classList.toggle('menu-open', open);
+            hb.setAttribute('aria-expanded', open ? 'true' : 'false'); document.body.style.overflow = open ? 'hidden' : '';
+        };
+        hb.addEventListener('click', function () { toggle(!mm.classList.contains('active')); });
+        mm.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { toggle(false); }); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') toggle(false); });
+    })();
     </script>
 </body>
 </html>

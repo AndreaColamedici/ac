@@ -94,9 +94,27 @@
             background: var(--grigio-chiaro);
             border: 1px solid var(--grigio-chiaro);
         }
+        .book-list-cover {
+            width: 72px;
+            height: auto;
+            aspect-ratio: 2 / 3;
+            object-fit: cover;
+            display: block;
+            background: var(--grigio-chiaro);
+        }
+        .book-list-cover--empty {
+            display: flex;
+            align-items: flex-end;
+            padding: 0.4rem;
+            font-family: 'Instrument Serif', serif;
+            font-size: 0.8rem;
+            line-height: 1.1;
+            color: #4a4d4d;
+            background: #eef0ef;
+        }
         .book-list-item {
             display: grid;
-            grid-template-columns: 80px 1fr auto;
+            grid-template-columns: 72px 80px 1fr auto;
             gap: 2rem;
             padding: 1.5rem 2rem;
             background: var(--bianco);
@@ -144,9 +162,11 @@
                 max-width: 250px;
             }
             .book-list-item {
-                grid-template-columns: 1fr;
-                gap: 0.5rem;
+                grid-template-columns: 72px 1fr;
+                gap: 0.5rem 1.25rem;
+                align-items: start;
             }
+            .book-list-cover { grid-row: span 3; }
             .book-list-publisher {
                 text-align: left;
             }
@@ -280,6 +300,7 @@
 
                 <div class="books-list reveal">
                     <div class="book-list-item">
+                        <img class="book-list-cover" src="assets/images/libri/arcipelago-delle-realta.jpg" alt="Arcipelago delle realtà, cover" width="72" height="108" loading="lazy" decoding="async">
                         <span class="book-list-year">2026</span>
                         <div>
                             <div class="book-list-title">Arcipelago delle realtà</div>
@@ -288,6 +309,7 @@
                         <div class="book-list-publisher">UTET</div>
                     </div>
                     <div class="book-list-item">
+                        <img class="book-list-cover" src="assets/images/libri/la-responsabilita-della-rivolta.jpg" alt="La responsabilità della rivolta, cover" width="72" height="108" loading="lazy" decoding="async">
                         <span class="book-list-year">2021</span>
                         <div>
                             <div class="book-list-title">La responsabilità della rivolta</div>
@@ -296,6 +318,7 @@
                         <div class="book-list-publisher">Tlon</div>
                     </div>
                     <div class="book-list-item">
+                        <img class="book-list-cover" src="assets/images/libri/il-codice-del-mito.jpg" alt="Il codice del mito, cover" width="72" height="108" loading="lazy" decoding="async">
                         <span class="book-list-year">2019</span>
                         <div>
                             <div class="book-list-title">Il codice del mito</div>
@@ -315,6 +338,7 @@
 
                 <div class="books-list reveal">
                     <div class="book-list-item">
+                        <span class="book-list-cover book-list-cover--empty" aria-hidden="true">The Daimonic Root</span>
                         <span class="book-list-year">2027</span>
                         <div>
                             <div class="book-list-title">The Daimonic Root</div>
@@ -338,6 +362,7 @@
 
                 <div class="books-list reveal">
                     <div class="book-list-item">
+                        <img class="book-list-cover" src="assets/images/libri/botanica-della-meraviglia.jpg" alt="Botanica della meraviglia, cover" width="72" height="108" loading="lazy" decoding="async">
                         <span class="book-list-year">2025</span>
                         <div>
                             <div class="book-list-title">Botanica della meraviglia</div>
@@ -346,6 +371,7 @@
                         <div class="book-list-publisher">HarperCollins</div>
                     </div>
                     <div class="book-list-item">
+                        <img class="book-list-cover" src="assets/images/libri/ma-chi-me-lo-fa-fare.jpg" alt="Ma chi me lo fa fare?, cover" width="72" height="108" loading="lazy" decoding="async">
                         <span class="book-list-year">2023</span>
                         <div>
                             <div class="book-list-title">Ma chi me lo fa fare?</div>
@@ -354,6 +380,7 @@
                         <div class="book-list-publisher">HarperCollins</div>
                     </div>
                     <div class="book-list-item">
+                        <span class="book-list-cover book-list-cover--empty" aria-hidden="true">Il gioco del pensiero</span>
                         <span class="book-list-year">2022</span>
                         <div>
                             <div class="book-list-title">Il gioco del pensiero</div>
@@ -362,6 +389,7 @@
                         <div class="book-list-publisher">Zanichelli</div>
                     </div>
                     <div class="book-list-item">
+                        <img class="book-list-cover" src="assets/images/libri/lalba-dei-nuovi-dei.jpg" alt="L'alba dei nuovi dèi, cover" width="72" height="108" loading="lazy" decoding="async">
                         <span class="book-list-year">2021</span>
                         <div>
                             <div class="book-list-title">L'alba dei nuovi dèi</div>
@@ -370,6 +398,7 @@
                         <div class="book-list-publisher">Mondadori</div>
                     </div>
                     <div class="book-list-item">
+                        <img class="book-list-cover" src="assets/images/libri/prendila-con-filosofia.jpg" alt="Prendila con filosofia, cover" width="72" height="108" loading="lazy" decoding="async">
                         <span class="book-list-year">2021</span>
                         <div>
                             <div class="book-list-title">Prendila con filosofia</div>
@@ -379,6 +408,7 @@
                         <div class="book-list-publisher">HarperCollins</div>
                     </div>
                     <div class="book-list-item">
+                        <img class="book-list-cover" src="assets/images/libri/liberati-della-brava-bambina.jpg" alt="Liberati della brava bambina, cover" width="72" height="108" loading="lazy" decoding="async">
                         <span class="book-list-year">2019</span>
                         <div>
                             <div class="book-list-title">Liberati della brava bambina</div>
@@ -388,6 +418,7 @@
                         <div class="book-list-publisher">HarperCollins</div>
                     </div>
                     <div class="book-list-item">
+                        <img class="book-list-cover" src="assets/images/libri/la-societa-della-performance.jpg" alt="La società della performance, cover" width="72" height="108" loading="lazy" decoding="async">
                         <span class="book-list-year">2018</span>
                         <div>
                             <div class="book-list-title">La società della performance</div>
@@ -396,6 +427,7 @@
                         <div class="book-list-publisher">Tlon</div>
                     </div>
                     <div class="book-list-item">
+                        <img class="book-list-cover" src="assets/images/libri/lezioni-di-meraviglia.jpg" alt="Lezioni di meraviglia, cover" width="72" height="108" loading="lazy" decoding="async">
                         <span class="book-list-year">2017</span>
                         <div>
                             <div class="book-list-title">Lezioni di meraviglia</div>
@@ -404,6 +436,7 @@
                         <div class="book-list-publisher">Tlon</div>
                     </div>
                     <div class="book-list-item">
+                        <img class="book-list-cover" src="assets/images/libri/tu-non-sei-dio.jpg" alt="Tu non sei Dio, cover" width="72" height="108" loading="lazy" decoding="async">
                         <span class="book-list-year">2016</span>
                         <div>
                             <div class="book-list-title">Tu non sei Dio</div>

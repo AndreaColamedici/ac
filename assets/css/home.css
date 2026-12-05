@@ -125,6 +125,10 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.02e
 .note p { margin-top: 1rem; max-width: 34em; }
 .note .more { display: inline-block; margin-top: 1rem; text-decoration: underline; text-underline-offset: .2em; }
 
+/* AGENDA compatta: una riga per appuntamento */
+.sec--next .agenda li { grid-template-columns: 3fr 7fr 2fr; padding-top: 16px; padding-bottom: 16px; }
+.sec--next .agenda-date { font-size: clamp(1.375rem, 2vw, 1.75rem); }
+
 /* RECENT: due colonne di voci, senza scatole */
 .recent { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 3vw, 44px) clamp(32px, 5vw, 80px); list-style: none; }
 .recent li { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1.25rem; }
@@ -167,7 +171,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.02e
 
 /* Tablet */
 @media (max-width: 1024px) {
-    .agenda li { grid-template-columns: 4fr 6fr; }
+    .agenda li, .sec--next .agenda li { grid-template-columns: 4fr 6fr; }
     .agenda-place { grid-column: 2; text-align: left; margin-top: -.25rem; }
     .shelf { grid-template-columns: 1fr; }
 }
@@ -180,7 +184,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.02e
     .hero-sub { margin-top: .85rem; }
     .hero-actions { margin-top: 1.4rem; }
     .hero-grid { gap: 28px; }
-    .agenda li { grid-template-columns: 1fr; gap: .35rem; }
+    .agenda li, .sec--next .agenda li { grid-template-columns: 1fr; gap: .35rem; }
     .agenda-place { grid-column: auto; }
     .covers { grid-template-columns: repeat(2, 1fr); }
     .covers figure:nth-child(even) { transform: none; }

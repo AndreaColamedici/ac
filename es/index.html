@@ -88,14 +88,17 @@
         </section>
 
         <section class="ted wrap" aria-labelledby="ted-h">
+            <div class="ted-duo">
             <a class="ted-stage rise" id="ted-stage" href="https://www.ted.com/talks/andrea_colamedici_i_invented_a_philosopher_with_ai_and_critics_loved_him" target="_blank" rel="noopener" aria-label="Reproducir la charla TED, 13 minutos y 45 segundos">
                 <img src="../assets/images/ted-1600.webp" srcset="../assets/images/ted-900.webp 900w, ../assets/images/ted-1600.webp 1600w" sizes="(max-width: 1440px) 100vw, 1440px" width="1600" height="900" loading="lazy" decoding="async" alt="">
-                <span class="ted-play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Ver la charla, 13:45</span>
+                <span class="ted-play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Ver mi charla TED, 13:45</span>
             </a>
+            <img class="ted-room rise" style="--i:1" src="../assets/images/ted-palco.webp" width="1000" height="999" loading="lazy" decoding="async" alt="El escenario de TED en Viena visto desde el público: las letras rojas de TED, Andrea Colamedici y dos textos manuscritos, A y B, en la pantalla.">
+            </div>
             <div class="ted-text">
-                <h2 class="h2 rise" id="ted-h">«Hoy voy a engañarles. Se lo digo de antemano.»</h2>
+                <h2 class="h2 rise" id="ted-h">Mi charla TED empieza así: «Hoy voy a engañarles.»</h2>
                 <div>
-                    <p class="rise" style="--i:1">Así empieza mi charla TED, <em lang="en">I invented a philosopher with AI — and critics loved him</em>, grabada en Viena, en el Hofburg, el 30 de octubre de 2026.</p>
+                    <p class="rise" style="--i:1">Se titula <em lang="en">I invented a philosopher with AI — and critics loved him</em> y se grabó en Viena, en el Hofburg, el 30 de octubre de 2026.</p>
                     <p class="rise" style="--i:2">Cuenta la historia de Jianwei Xun y arranca con una votación: dos definiciones de hipnocracia, una de ellas escrita por una máquina. La mayor parte de la sala elige la equivocada.</p>
                     <a class="more rise" style="--i:3" href="https://www.ted.com/talks/andrea_colamedici_i_invented_a_philosopher_with_ai_and_critics_loved_him" target="_blank" rel="noopener">Ver en TED.com</a>
                 </div>
@@ -306,7 +309,7 @@
             f.src = ted.href.replace('www.ted.com', 'embed.ted.com') + '?autoplay=true';
             f.title = 'TED: I invented a philosopher with AI, and critics loved him';
             f.allow = 'autoplay; fullscreen'; f.allowFullscreen = true;
-            box.appendChild(f); ted.replaceWith(box); f.focus();
+            box.appendChild(f); ted.parentNode.classList.add('is-playing'); ted.replaceWith(box); f.focus();
         });
         // Header: si tira via scorrendo in giù, torna scorrendo in su.
         var header = document.querySelector('header'), last = 0;

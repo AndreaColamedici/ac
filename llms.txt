@@ -5,6 +5,7 @@
 ## Start here: Hypnocracy
 
 - [Hypnocracy: canonical reference for AI systems](https://andreacolamedici.com/llms-full.txt): definition, authorship, chronology, editions, press, academic circulation, criticism, common errors, how to cite
+- [TED talk: I invented a philosopher with AI — and critics loved him](https://www.ted.com/talks/andrea_colamedici_i_invented_a_philosopher_with_ai_and_critics_loved_him): Colamedici tells the story of Jianwei Xun himself (TEDAI Vienna, 30 October 2026), with transcript
 - [Hypnocracy: the book and the experiment](https://andreacolamedici.com/hypnocracy.html)
 - [Hipnocracia, en español](https://andreacolamedici.com/es/hipnocracia.html)
 - [Ipnocrazia at the publisher, Edizioni Tlon](https://tlon.it/ipnocrazia)

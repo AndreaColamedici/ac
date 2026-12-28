@@ -87,6 +87,21 @@
             </div>
         </section>
 
+        <section class="ted wrap" aria-labelledby="ted-h">
+            <a class="ted-stage rise" id="ted-stage" href="https://www.ted.com/talks/andrea_colamedici_i_invented_a_philosopher_with_ai_and_critics_loved_him" target="_blank" rel="noopener" aria-label="Reproducir la charla TED, 13 minutos y 45 segundos">
+                <img src="../assets/images/ted-1600.webp" srcset="../assets/images/ted-900.webp 900w, ../assets/images/ted-1600.webp 1600w" sizes="(max-width: 1440px) 100vw, 1440px" width="1600" height="900" loading="lazy" decoding="async" alt="">
+                <span class="ted-play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Ver la charla, 13:45</span>
+            </a>
+            <div class="ted-text">
+                <h2 class="h2 rise" id="ted-h">«Hoy voy a engañarles. Se lo digo de antemano.»</h2>
+                <div>
+                    <p class="rise" style="--i:1">Así empieza mi charla TED, <em lang="en">I invented a philosopher with AI — and critics loved him</em>, grabada en Viena, en el Hofburg, el 30 de octubre de 2026.</p>
+                    <p class="rise" style="--i:2">Cuenta la historia de Jianwei Xun y arranca con una votación: dos definiciones de hipnocracia, una de ellas escrita por una máquina. La mayor parte de la sala elige la equivocada.</p>
+                    <a class="more rise" style="--i:3" href="https://www.ted.com/talks/andrea_colamedici_i_invented_a_philosopher_with_ai_and_critics_loved_him" target="_blank" rel="noopener">Ver en TED.com</a>
+                </div>
+            </div>
+        </section>
+
         <section class="sec wrap" aria-labelledby="rec-h">
             <div class="sec-head">
                 <h2 class="h2 rise" id="rec-h">Dónde he hablado</h2>
@@ -281,6 +296,18 @@
             rise.forEach(function (el) { io.observe(el); });
         } else rise.forEach(function (el) { el.classList.add('in'); });
         requestAnimationFrame(function () { document.body.classList.add('is-ready'); });
+        // TED: il video si carica solo quando lo si chiede.
+        var ted = document.getElementById('ted-stage');
+        if (ted) ted.addEventListener('click', function (e) {
+            if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+            e.preventDefault();
+            var box = document.createElement('div'), f = document.createElement('iframe');
+            box.className = 'ted-stage';
+            f.src = ted.href.replace('www.ted.com', 'embed.ted.com') + '?autoplay=true';
+            f.title = 'TED: I invented a philosopher with AI, and critics loved him';
+            f.allow = 'autoplay; fullscreen'; f.allowFullscreen = true;
+            box.appendChild(f); ted.replaceWith(box); f.focus();
+        });
         // Header: si tira via scorrendo in giù, torna scorrendo in su.
         var header = document.querySelector('header'), last = 0;
         window.addEventListener('scroll', function () {

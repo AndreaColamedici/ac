@@ -74,6 +74,20 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.02e
 .sec-head { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(24px, 4vw, 64px); align-items: end; margin-bottom: clamp(32px, 4vw, 56px); }
 .sec-head p { max-width: 34em; color: var(--ink-2); }
 
+/* TED: il palco a tutta larghezza, il video si apre lì dentro */
+.ted { margin-top: clamp(72px, 9vw, 140px); }
+.ted-stage { display: block; position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--field); }
+.ted-stage img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1.4s var(--ease); }
+.ted-stage:hover img { transform: scale(1.025); }
+.ted-stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.ted-play { position: absolute; left: clamp(14px, 2.4vw, 36px); bottom: clamp(14px, 2.4vw, 36px); display: inline-flex; align-items: center; gap: .7rem; min-height: 60px; padding: 0 1.5rem 0 1.2rem; background: #fff; color: var(--ink); font-weight: 500; transition: background .25s, color .25s; }
+.ted-stage:hover .ted-play { background: #eb0028; color: #fff; }
+.ted-text { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(24px, 4vw, 64px); margin-top: clamp(28px, 3.4vw, 52px); }
+.ted-text h2 { font-size: clamp(2.25rem, 4.5vw, 4.1rem); line-height: 1; }
+.ted-text p { max-width: 34em; }
+.ted-text p + p { margin-top: 1rem; }
+.ted-text .more { display: inline-block; margin-top: 1.25rem; }
+
 /* UPCOMING: date grandi, una riga per appuntamento */
 .agenda { list-style: none; }
 .agenda li { display: grid; grid-template-columns: 5fr 5fr 2fr; gap: clamp(16px, 4vw, 64px); padding: clamp(20px, 2.2vw, 30px) 0; align-items: baseline; }
@@ -178,6 +192,9 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.02e
 /* Telefono: una composizione sua */
 @media (max-width: 860px) {
     .hero-grid, .sec-head, .field-grid, .book, .bio-grid, .notes, .recent { grid-template-columns: 1fr; }
+    .ted-text { grid-template-columns: 1fr; }
+    .ted-stage { aspect-ratio: 4 / 3; }
+    .ted-stage img { object-position: 72% 50%; }
     .hero-media { order: -1; }
     .hero-photo { aspect-ratio: 16 / 10; }
     .hero-x { padding-top: 96px; }
